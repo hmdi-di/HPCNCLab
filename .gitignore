@@ -1,0 +1,2 @@
+.DS_Store  # Ignores macOS system files
+*.o        # Ignores all C/C++ object files
